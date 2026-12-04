@@ -2,6 +2,9 @@
 #Should Have Name
 name: Hello
 
+# On tells when the workflow shoud run
+on:
+  workflow_dispatch:
 # Jobs
 #Should be inside the workflow
 jobs:
