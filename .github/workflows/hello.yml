@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: say hello to everyone
-        run: echo "Hello World"
+        run: echo "Hello World Stark"
 
 # Steps
 #Should be inside the job
